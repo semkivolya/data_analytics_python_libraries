@@ -1,0 +1,6 @@
+{
+    "typeCheckingMode": "basic",
+    "reportAttributeAccessIssue": "warning",
+    "reportOptionalMemberAccess": "warning",
+    "reportUnknownMemberType": "warning"
+}
